@@ -4,7 +4,7 @@
 
 Unofficial Genshin Impact–themed mods for Slay the Spire 2, with tools and knowledge for fellow mod makers.
 
-[游玩娜维娅](https://steamcommunity.com/sharedfiles/filedetails/?id=3810999936) · [游玩夏洛蒂](https://steamcommunity.com/sharedfiles/filedetails/?id=3812082715) · [游玩迪希雅](https://steamcommunity.com/sharedfiles/filedetails/?id=3814365813) · [浏览项目](https://github.com/orgs/SlayTheCircle/repositories) · [制作新模组](https://github.com/SlayTheCircle/STS2-Template) · [获取帮助](https://github.com/SlayTheCircle/.github/blob/main/SUPPORT.md)
+[开始游玩 / Play](#开始游玩--play) · [制作新模组 / Make a mod](https://github.com/SlayTheCircle/STS2-Template) · [获取帮助 / Support](https://github.com/SlayTheCircle/.github/blob/main/SUPPORT.md)
 
 ## 我们的项目 / Projects
 
@@ -13,24 +13,28 @@ Unofficial Genshin Impact–themed mods for Slay the Spire 2, with tools and kno
 | [娜维娅 / Navia](https://github.com/SlayTheCircle/STS2-Navia) | 以装填、礼炮轰鸣、摩拉与支援构筑为主题的可玩角色 | 已发布 · [Steam 工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3810999936) · [最新发行](https://github.com/SlayTheCircle/STS2-Navia/releases/latest) |
 | [夏洛蒂 / Charlotte](https://github.com/SlayTheCircle/STS2-Charlotte) | 围绕留影、聚焦与新闻展开战斗的可玩角色 | 已发布 · [Steam 工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3812082715) · [最新发行](https://github.com/SlayTheCircle/STS2-Charlotte/releases/latest) |
 | [迪希雅 / Dehya](https://github.com/SlayTheCircle/STS2-Dehya) | 以生命为薪——失血换来力量、荆棘与反击的搏命可玩角色 | 已发布 · [Steam 工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3814365813) · [最新发行](https://github.com/SlayTheCircle/STS2-Dehya/releases/latest) |
+| [神里绫华 / Ayaka](https://github.com/SlayTheCircle/STS2-Ayaka) | 交替使用轻击与重击，强化打击与防御，通过消耗使霜见雪关扉成长 | 已发布 · [Steam 工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3817727143) · [最新发行](https://github.com/SlayTheCircle/STS2-Ayaka/releases/latest) |
+| [莉奈娅 / Linnea](https://github.com/SlayTheCircle/STS2-Linnea) | 与露米同行，围绕鼓励、预知与矿石构筑牌组 | 已发布 · [Steam 工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3841137188) · [最新发行](https://github.com/SlayTheCircle/STS2-Linnea/releases/latest) |
+| [法尔伽 / Varka](https://github.com/SlayTheCircle/STS2-Varka) | 在战斗中消耗能量，通过信笺选择「谁人的思念」 | 已发布 · [Steam 工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3849033365) · [最新发行](https://github.com/SlayTheCircle/STS2-Varka/releases/latest) |
+| [赛诺 / Cyno](https://github.com/SlayTheCircle/STS2-Cyno) | 围绕时机、正法与凭依构筑牌组，把握出牌时机触发额外效果 | 已发布 · [Steam 工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3849033636) · [最新发行](https://github.com/SlayTheCircle/STS2-Cyno/releases/latest) |
 | [STS2-Template](https://github.com/SlayTheCircle/STS2-Template) | 从角色模组工程提炼的开发模板，提供双分支构建、变体 Loader、审计与文档骨架 | 开发工具 · [使用指南](https://github.com/SlayTheCircle/STS2-Template#用法) · [新仓上手](https://github.com/SlayTheCircle/STS2-Template/blob/main/docs/dev/onboarding.md) |
 
-Navia, Charlotte and Dehya are released. STS2-Template is a starting point for developers.
+Each character above is available on Steam Workshop and GitHub Releases. STS2-Template is a starting point for developers.
 
 ## 开始游玩 / Play
 
-推荐通过 Steam 工坊订阅[娜维娅](https://steamcommunity.com/sharedfiles/filedetails/?id=3810999936)、[夏洛蒂](https://steamcommunity.com/sharedfiles/filedetails/?id=3812082715)或[迪希雅](https://steamcommunity.com/sharedfiles/filedetails/?id=3814365813)，并一并订阅依赖 [RitsuLib](https://steamcommunity.com/sharedfiles/filedetails/?id=3747602295)。手动安装包可从各项目的最新发行获取：[娜维娅](https://github.com/SlayTheCircle/STS2-Navia/releases/latest) · [夏洛蒂](https://github.com/SlayTheCircle/STS2-Charlotte/releases/latest) · [迪希雅](https://github.com/SlayTheCircle/STS2-Dehya/releases/latest)。
+在上表选择角色，订阅对应的 Steam 工坊物品及必需依赖 [RitsuLib](https://steamcommunity.com/sharedfiles/filedetails/?id=3747602295)。手动安装请打开该角色的「最新发行」，下载与游戏分支匹配的安装包。
 
-安装步骤、游戏兼容范围与依赖版本以各项目 README、发行说明和 STATUS 为准。开发中的源码仓库不代表已经提供完整可安装包。
+安装步骤、游戏兼容范围与依赖版本见各项目 README 和发行说明。
 
-Subscribe to Navia, Charlotte or Dehya together with RitsuLib on Steam Workshop, or use each project's GitHub Releases for manual installation. Check the project's README and release notes for compatibility and installation requirements.
+Choose a character from the table and subscribe to its Steam Workshop item and RitsuLib. For manual installation, open the character’s latest release and download the package for your game branch.
 
 ## 一起制作 / Contribute
 
 欢迎带着测试反馈、玩法设计、翻译、代码、文档或有明确授权的美术与音频参与。
 
 - **报告 Bug 或提出建议**：前往对应项目的 Issues，附上版本、环境和复现步骤。
-- **讨论玩法与使用问题**：前往[娜维娅工坊评论区](https://steamcommunity.com/sharedfiles/filedetails/?id=3810999936)、[夏洛蒂工坊评论区](https://steamcommunity.com/sharedfiles/filedetails/?id=3812082715)或[迪希雅工坊评论区](https://steamcommunity.com/sharedfiles/filedetails/?id=3814365813)；娜维娅也可使用 [Discussions](https://github.com/SlayTheCircle/STS2-Navia/discussions)。其他项目按其 SUPPORT 指引参与。
+- **讨论玩法与使用问题**：在[支持导航](https://github.com/SlayTheCircle/.github/blob/main/SUPPORT.md)查询各角色的工坊评论、Issues 或 Discussions 入口。
 - **提交贡献**：先阅读对应项目的 CONTRIBUTING；通用约定见[组织贡献指南](https://github.com/SlayTheCircle/.github/blob/main/CONTRIBUTING.md)。
 - **开始自己的模组**：从 [STS2-Template](https://github.com/SlayTheCircle/STS2-Template) 派生新仓库。
 
