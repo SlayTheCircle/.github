@@ -18,8 +18,9 @@ Unofficial Genshin Impact–themed mods for Slay the Spire 2, with tools and kno
 | [法尔伽 / Varka](https://github.com/SlayTheCircle/STS2-Varka) | 在战斗中消耗能量，通过信笺选择「谁人的思念」 | 已发布 · [Steam 工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3849033365) · [最新发行](https://github.com/SlayTheCircle/STS2-Varka/releases/latest) |
 | [赛诺 / Cyno](https://github.com/SlayTheCircle/STS2-Cyno) | 围绕时机、正法与凭依构筑牌组，把握出牌时机触发额外效果 | 已发布 · [Steam 工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3849033636) · [最新发行](https://github.com/SlayTheCircle/STS2-Cyno/releases/latest) |
 | [STS2-Template](https://github.com/SlayTheCircle/STS2-Template) | 从角色模组工程提炼的开发模板，提供双分支构建、变体 Loader、审计与文档骨架 | 开发工具 · [使用指南](https://github.com/SlayTheCircle/STS2-Template#用法) · [新仓上手](https://github.com/SlayTheCircle/STS2-Template/blob/main/docs/dev/onboarding.md) |
+| [SpireStage](https://github.com/SlayTheCircle/SpireStage) | 在真实游戏中自动测试模组，或打开游戏窗口观看 AI 通过 MCP 爬塔 | 开发工具 · [上手指南](https://github.com/SlayTheCircle/SpireStage#readme) · [最新发行](https://github.com/SlayTheCircle/SpireStage/releases/latest) |
 
-Each character above is available on Steam Workshop and GitHub Releases. STS2-Template is a starting point for developers.
+Each character above is available on Steam Workshop and GitHub Releases. Use STS2-Template to start a mod and SpireStage to playtest it or watch an AI play.
 
 ## 开始游玩 / Play
 

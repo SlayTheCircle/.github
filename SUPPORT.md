@@ -12,6 +12,7 @@
 | 法尔伽 | [README](https://github.com/SlayTheCircle/STS2-Varka#readme) · [工坊订阅](https://steamcommunity.com/sharedfiles/filedetails/?id=3849033365) · [最新发行](https://github.com/SlayTheCircle/STS2-Varka/releases/latest) | [Issues](https://github.com/SlayTheCircle/STS2-Varka/issues) | [Issues](https://github.com/SlayTheCircle/STS2-Varka/issues) |
 | 赛诺 | [README](https://github.com/SlayTheCircle/STS2-Cyno#readme) · [工坊订阅](https://steamcommunity.com/sharedfiles/filedetails/?id=3849033636) · [最新发行](https://github.com/SlayTheCircle/STS2-Cyno/releases/latest) | [Issues](https://github.com/SlayTheCircle/STS2-Cyno/issues) | [Issues](https://github.com/SlayTheCircle/STS2-Cyno/issues) |
 | 模组模板 | [README](https://github.com/SlayTheCircle/STS2-Template#readme) · [新仓上手](https://github.com/SlayTheCircle/STS2-Template/blob/main/docs/dev/onboarding.md) | [Issues](https://github.com/SlayTheCircle/STS2-Template/issues) | 项目 Issues |
+| SpireStage 模组测试与 AI 观赛 | [安装与使用](https://github.com/SlayTheCircle/SpireStage#readme) · [最新发行](https://github.com/SlayTheCircle/SpireStage/releases/latest) | [Issues](https://github.com/SlayTheCircle/SpireStage/issues) | [项目 Issues](https://github.com/SlayTheCircle/SpireStage/issues) |
 | 组织主页与公共配置 | [组织主页](https://github.com/SlayTheCircle) · [仓库说明](https://github.com/SlayTheCircle/.github#readme) | [.github Issues](https://github.com/SlayTheCircle/.github/issues) | .github Issues |
 
 其他项目请从[组织仓库列表](https://github.com/orgs/SlayTheCircle/repositories)进入，优先阅读它自己的 README、SUPPORT 和现有问题。组织仓库中的 Issues 用于组织主页和公共配置；具体模组问题应提交到对应项目。
